@@ -6,12 +6,11 @@ body{margin:0;background:#f7f4ea} #srs-paper{max-width:1060px;margin:auto;min-he
 #srs-paper nav{display:flex;gap:16px;flex-wrap:wrap}#srs-paper .seal{display:inline-grid;place-items:center;border:3px double #586754;border-radius:50%;width:45px;height:45px;font:italic 21px Georgia;color:#465940}
 #srs-paper h1{font:normal clamp(36px,6vw,76px)/.99 Georgia,serif;letter-spacing:-.055em;margin:.65em 0 .26em}
 #srs-paper .purpose{font-size:clamp(19px,2.4vw,26px);max-width:38ch;font-style:italic}
-#srs-paper .slip{max-width:34em;margin:30px 0 32px auto;background:#dbe7eb;color:#243f4c;border-top:1px solid #9baeb4;box-shadow:1px 3px 4px #28303026;padding:17px 24px;transform:rotate(-1deg);animation:srsfile .5s 1.6s backwards}
-@keyframes srsfile{from{opacity:0;transform:translateY(-7px) rotate(0)}}@media(prefers-reduced-motion:reduce){#srs-paper .slip{animation:none}}
+#srs-paper .slip{margin:30px 0 32px;background:#dbe7eb;color:#243f4c;border-top:1px solid #9baeb4;box-shadow:1px 3px 4px #28303026;padding:17px 24px}
 #srs-paper .slip p{font-size:21px;margin:.3em 0}
 #srs-paper .pair{border-block:1px solid #969987;padding:21px 0;display:grid;grid-template-columns:1fr 1fr;gap:32px}
 #srs-paper h2{font:normal 26px/1.15 Georgia;margin:0 0 12px;letter-spacing:-.025em}#srs-paper .letter{padding-left:24px;border-left:1px solid #bebeb0}#srs-paper .letter p{font-style:italic}
-#srs-paper .end{max-width:39em;margin:32px auto 6px}#srs-paper .btn{display:inline-block;background:#304237;color:#fffaf0;text-decoration:none;padding:10px 17px;margin-top:8px;font:15px Georgia}
+#srs-paper .end{max-width:38em;margin:32px 0 6px}#srs-paper .btn{display:inline-block;background:#304237;color:#fffaf0;text-decoration:none;padding:10px 17px;margin-top:8px;font:15px Georgia}
 @media(max-width:570px){#srs-paper .pair{grid-template-columns:1fr;gap:20px}#srs-paper .letter{border-left:0;border-top:1px solid #bebeb0;padding:18px 0 0}#srs-paper nav{gap:8px}}
 
 #srs-paper{border-top:8px solid #263e34;background-color:#f7f4ea}
@@ -20,5 +19,5 @@ body{margin:0;background:#f7f4ea} #srs-paper{max-width:1060px;margin:auto;min-he
 #srs-paper .registry{display:flex;justify-content:space-between;gap:10px;margin-top:12px;color:#586052;font:11px/1.45 monospace;letter-spacing:.05em}
 #srs-paper .slip{position:relative;max-width:38em;border-left:4px solid #38596b;background:#e2ebef;box-shadow:1px 3px 4px #28303026}
 #srs-paper .filing{margin-top:12px;padding-top:6px;border-top:1px solid #9dafb8;font:11px monospace;letter-spacing:.06em}
-#srs-paper .record{margin:32px auto;max-width:38em}#srs-paper .record p{margin:1em 0}
+#srs-paper .record{margin:32px 0;max-width:38em}#srs-paper .record p{margin:1em 0}
 @media(max-width:570px){#srs-paper header{align-items:flex-start;flex-wrap:wrap}#srs-paper nav{font-size:10px}#srs-paper .office{font-size:15px}}
